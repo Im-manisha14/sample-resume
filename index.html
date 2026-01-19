@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Resume Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    
+    <header>
+      <h1>Online Resume Builder</h1>
+      <h3>Fill in the details below to create your resume</h3>
+    </header>
+
+    <main class="main">
+      
+      <section class="form-panel">
+        <form id="resume-form" novalidate>
+          
+          <h2>Personal Details</h2>
+          <div class="grid">
+            
+            <div class="field">
+              <label for="fullName">Name *</label>
+              <input type="text" id="fullName" name="fullName" required>
+              <div class="error" data-for="fullName"></div>
+            </div>
+
+            <div class="field">
+              <label for="dob">Date of Birth *</label>
+              <input type="date" id="dob" name="dob" required>
+              <div class="error" data-for="dob"></div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+              <div class="error" data-for="email"></div>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" required>
+              <div class="error" data-for="phone"></div>
+            </div>
+
+            <div class="field full">
+              <label for="address">Address *</label>
+              <input type="text" id="address" name="address" required>
+              <div class="error" data-for="address"></div>
+            </div>
+          </div>
+
+          <h2>Educational Details</h2>
+          
+          <div class="field">
+            <label for="qualification">Qualification *</label>
+            <input type="text" id="qualification" name="qualification" required>
+            <div class="error" data-for="qualification"></div>
+          </div>
+          
+          <div class="field">
+            <label for="skills">Skills *</label>
+            <textarea id="skills" name="skills" rows="3" required></textarea>
+            <div class="error" data-for="skills"></div>
+          </div>
+          
+          <div class="field">
+            <label for="experience">Experience *</label>
+            <textarea id="experience" name="experience" rows="4" required></textarea>
+            <div class="error" data-for="experience"></div>
+          </div>
+          
+          <div class="field">
+            <label for="projects">Projects *</label>
+            <textarea id="projects" name="projects" rows="4" required></textarea>
+            <div class="error" data-for="projects"></div>
+          </div>
+          
+          <div class="field">
+            <label for="interests">Interests *</label>
+            <textarea id="interests" name="interests" rows="2" required></textarea>
+            <div class="error" data-for="interests"></div>
+          </div>
+
+          <div class="actions">
+            <button type="reset">Clear Form</button>
+            <button type="submit">Generate Resume</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="preview-panel">
+        <div id="resume-preview" class="resume">
+          
+          <div class="r-header">
+            <h1 id="r-name"></h1>
+            <p class="contact">
+              <span id="r-dob"></span><br>
+              <span id="r-email"></span> • <span id="r-phone"></span><br>
+              <span id="r-address"></span>
+            </p>
+          </div>
+          
+          <section>
+            <h3>Educational Details</h3>
+            <div class="detail-item">
+              <p><strong>Qualification:</strong> <span id="r-qualification"></span></p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Skills:</strong></p>
+              <p id="r-skills" class="detail-content"></p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Experience:</strong></p>
+              <p id="r-experience" class="detail-content"></p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Projects:</strong></p>
+              <p id="r-projects" class="detail-content"></p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Interests:</strong></p>
+              <p id="r-interests" class="detail-content"></p>
+            </div>
+          </section>
+
+        </div>
+      </aside>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
